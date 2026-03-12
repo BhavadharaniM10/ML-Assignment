@@ -1,0 +1,6 @@
+# Ignore datasets
+*.csv
+
+# Ignore saved models
+*.pkl
+*.joblib
